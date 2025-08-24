@@ -1,0 +1,110 @@
+/* Page layout */
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  padding: 24px;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  padding: 28px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+  color: #1f2937;
+}
+.subtitle {
+  margin: 0 0 18px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Fields */
+.field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+label {
+  font-size: 13px;
+  color: #374151;
+}
+
+input {
+  outline: none;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+/* Password wrapper */
+.passwrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.showbtn {
+  position: absolute;
+  right: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  color: #6366f1;
+  padding: 6px 8px;
+}
+
+/* Button */
+.primary {
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 12px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.05s ease, background 0.2s ease;
+}
+.primary:hover { background: #1d4ed8; }
+.primary:active { transform: translateY(1px); }
+.primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Alerts */
+.alert {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.alert.ok { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+.alert.err { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+.meta {
+  margin-top: 10px;
+  text-align: center;
+}
+.meta a {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 13px;
+}
+.meta a:hover { text-decoration: underline; }
